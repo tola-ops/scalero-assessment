@@ -27,7 +27,7 @@ The script `Sorting.py` performs the following analyses:
 3.  **File Setup:** Place the `Sorting.py` script and the three CSV files (`Product.csv`, `Revenue.csv`, and `Campaign Performance.csv`) in the same directory.
 4.  **Execution:** Run the script from your terminal:
     ```bash
-    python data_analysis.py
+    python Sorting.py
     ```
 
 After successful execution, a file named `Data_Analysis_Results.xlsx` will be created in the same directory.

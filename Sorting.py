@@ -1,12 +1,12 @@
 import pandas as pd
 
-Product = pd.read_csv("./downloads/csv/product.csv")
+Product = pd.read_csv("./Product.csv")
 print(Product)
 
-Revenue=pd.read_csv("./downloads/csv/Revenue.csv")
+Revenue=pd.read_csv("./Revenue.csv")
 print(Revenue)
 
-Performance=pd.read_csv("./downloads/csv/Campaign Performance.csv")
+Performance=pd.read_csv("./Campaign Performance.csv")
 print(Performance)
 
 product_revenue = Product.groupby('Product Name')['Total Ordered Product Value'].sum().reset_index()
